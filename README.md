@@ -41,20 +41,3 @@
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
 </div>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ayodhya98&show_icons=true&theme=radical" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayodhya98&layout=compact&theme=radical&langs_count=6" />
-</p>
-
----
-
-### 🏆 GitHub Trophies
-
-<p align="center"> 
-  <img src="https://github-profile-trophy.vercel.app/?username=ayodhya98&theme=radical&row=1&column=4" alt="GitHub Trophies" />
-</p>
